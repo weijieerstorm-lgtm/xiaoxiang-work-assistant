@@ -33,12 +33,12 @@
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载最新的 `小象工作助手 <版本>.exe`，直接双击运行。
+到 [Releases](../../releases/latest) 下载 `xiaoxiang-work-assistant-<版本>.exe`，直接双击运行（文件名是英文，程序界面是中文）。
 
 每个版本都附 `SHA256SUMS.txt`，下载后可以这样核对：
 
 ```powershell
-Get-FileHash .\小象工作助手*.exe -Algorithm SHA256
+Get-FileHash .\xiaoxiang-work-assistant-*.exe -Algorithm SHA256
 ```
 
 ## 隐私
